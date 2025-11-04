@@ -1,0 +1,14 @@
+/Users/justinfababier/Documents/GitHub/csharp-practice/hello-world/bin/Debug/net9.0/hello-world
+/Users/justinfababier/Documents/GitHub/csharp-practice/hello-world/bin/Debug/net9.0/hello-world.deps.json
+/Users/justinfababier/Documents/GitHub/csharp-practice/hello-world/bin/Debug/net9.0/hello-world.runtimeconfig.json
+/Users/justinfababier/Documents/GitHub/csharp-practice/hello-world/bin/Debug/net9.0/hello-world.dll
+/Users/justinfababier/Documents/GitHub/csharp-practice/hello-world/bin/Debug/net9.0/hello-world.pdb
+/Users/justinfababier/Documents/GitHub/csharp-practice/hello-world/obj/Debug/net9.0/hello-world.GeneratedMSBuildEditorConfig.editorconfig
+/Users/justinfababier/Documents/GitHub/csharp-practice/hello-world/obj/Debug/net9.0/hello-world.AssemblyInfoInputs.cache
+/Users/justinfababier/Documents/GitHub/csharp-practice/hello-world/obj/Debug/net9.0/hello-world.AssemblyInfo.cs
+/Users/justinfababier/Documents/GitHub/csharp-practice/hello-world/obj/Debug/net9.0/hello-world.csproj.CoreCompileInputs.cache
+/Users/justinfababier/Documents/GitHub/csharp-practice/hello-world/obj/Debug/net9.0/hello-world.dll
+/Users/justinfababier/Documents/GitHub/csharp-practice/hello-world/obj/Debug/net9.0/refint/hello-world.dll
+/Users/justinfababier/Documents/GitHub/csharp-practice/hello-world/obj/Debug/net9.0/hello-world.pdb
+/Users/justinfababier/Documents/GitHub/csharp-practice/hello-world/obj/Debug/net9.0/hello-world.genruntimeconfig.cache
+/Users/justinfababier/Documents/GitHub/csharp-practice/hello-world/obj/Debug/net9.0/ref/hello-world.dll
